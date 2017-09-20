@@ -1,5 +1,5 @@
 # Recipes For Destruction
-I made Recipes For Destruction because **_while _**I was annoyed that explosions would just ERASE blocks from existence, (Making TNT largely useless for anything except wholesale destruction, or making huge tunnels, while making creepers incredibly annoying, because you'll never have enough to fill in the holes that the little bastards leave everywhere.) things felt completely cheap when I played with mods that either filled the holes back in automatically, or stopped creepers from destroying things at all.
+I made Recipes For Destruction because **_while_** I was annoyed that explosions would just ERASE blocks from existence, (Making TNT largely useless for anything except wholesale destruction, or making huge tunnels, while making creepers incredibly annoying, because you'll never have enough to fill in the holes that the little bastards leave everywhere.) things felt completely cheap when I played with mods that either filled the holes back in automatically, or stopped creepers from destroying things at all.
 
 Playing like that just killed any kind of fear from creepers and made them pointless, instead of actually making them feel fair. So I designed this mod, to make them feel fair, and a little more realistic.
 
